@@ -1,26 +1,19 @@
 # WFH Survival — E-Commerce Academic Project
 
-Academic e-commerce project built around **PrestaShop** and deployed on a temporary Microsoft Azure Virtual Machine using Docker containers.
+Academic e-commerce project built around **PrestaShop**, hosted on a temporary Microsoft Azure environment for evaluation and live demonstration.
 
-## What the Project Is
-**WFH Survival** is a concept online store focused on work-from-home equipment and desk setups. The goal of the assignment was to set up a working storefront, configure commercial and UX features, test real user flows, and document the deliverable for presentation.
+## Overview
+**WFH Survival** is a concept online store for work-from-home equipment and desk setups. The project focused on turning an idea into a usable storefront, configuring commercial and UX elements, testing end-to-end user flows, and documenting the deliverable.
 
-## Key Features & Setup
-- **Bilingual Storefront (EL/EN):** Product catalog organized into categories, variants, pricing, and promotional coupons.
-- **WFH Setup Finder Quiz:** Interactive guided product-selection flow to help visitors narrow down their setup.
-- **Catalog & Operations:** Checkout/shipping/payment configuration, back-office role/access testing, and catalog export support.
-- **Hosting Stack (As Deployed):** PrestaShop application container backed by a database container (MariaDB) and a reverse proxy (Caddy) for HTTPS access on Azure.
+## What Was Configured & Tested
+- **Storefront & Catalog (EL/EN):** Bilingual product structure, categories, variants, pricing, and promotional coupons.
+- **WFH Setup Finder Quiz:** Interactive guided flow designed to help visitors narrow down their setup.
+- **Commerce & Access Checks:** Shipping/checkout review, role/access testing, and catalog export verification.
+- **QA & Honest Documentation:** Functional checks across core flows, noting platform quirks, edge cases, and practical workarounds.
 
-## QA, Limitations & Learnings
-- Performed end-to-end functional checks across storefront navigation, variants, coupons, and quiz flows.
-- Documented real platform quirks, edge cases, and workarounds discovered during testing rather than hiding them.
-- Handled practical constraints around access/roles, presentation readiness, and temporary cloud credits.
-
-## Repository Contents
-- `compose.yaml` — Sanitized container setup (credentials and personal details removed).
-- `Caddyfile` — Reverse proxy routing configuration used for the temporary domain.
-- `docs/screenshots/` — 7 screenshots capturing the storefront, product/variant views, quiz, flows, and deliverable state.
+## Visual Documentation
+All visual evidence is stored in `docs/screenshots/` (7 screenshots covering the storefront, catalog/variants, quiz, user flows, and project state).
 
 ## Status & Notes
-- The live Azure deployment (`wfh-survival.austriaeast.cloudapp.azure.com`) was temporary for academic evaluation and credit management and is scheduled for decommissioning.
-- Sensitive credentials, database dumps, and personal identifiers are intentionally excluded.
+- The temporary Azure deployment was decommissioned after evaluation and credit management.
+- Credentials, personal identifiers, and database exports are intentionally excluded from this repository.
