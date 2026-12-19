@@ -21,22 +21,22 @@ All visual evidence is stored in `docs/screenshots/` (7 screenshots covering the
 ## Visual Documentation
 
 ### 1. Homepage
-![Homepage](docs/screenshots/HomePage.png)
+![Homepage](docs/screenshots/HomePage.jpg)
 
 ### 2. Categories
-![Categories](docs/screenshots/Categories_WFH.png)
+![Categories](docs/screenshots/Categories_WFH.jpg)
 
 ### 3. WFH Setup Finder Quiz
-![WFH Setup Finder Quiz](docs/screenshots/QUIZ_WFH.png)
+![WFH Setup Finder Quiz](docs/screenshots/QUIZ_WFH.jpg)
 
 ### 4. Product Page
-![Product Page](docs/screenshots/ProductScreen.png)
+![Product Page](docs/screenshots/ProductScreen.jpg)
 
 ### 5. Favourites / Wishlist
-![Favourites](docs/screenshots/Favourites_WFH.png)
+![Favourites](docs/screenshots/Favourites_WFH.jpg)
 
 ### 6. Shopping Cart
-![Shopping Cart](docs/screenshots/shopping_cart%20WFH.png)
+![Shopping Cart](docs/screenshots/shopping_cart%20WFH.jpg)
 
 ### 7. Product Catalog (Back Office)
-![Product Catalog](docs/screenshots/ProductCatalog%20WFH.png)
+![Product Catalog](docs/screenshots/ProductCatalog%20WFH.jpg)
