@@ -17,3 +17,26 @@ All visual evidence is stored in `docs/screenshots/` (7 screenshots covering the
 ## Status & Notes
 - The temporary Azure deployment was decommissioned after evaluation and credit management.
 - Credentials, personal identifiers, and database exports are intentionally excluded from this repository.
+
+## Visual Documentation
+
+### 1. Homepage
+![Homepage](docs/screenshots/HomePage.png)
+
+### 2. Categories
+![Categories](docs/screenshots/Categories_WFH.png)
+
+### 3. WFH Setup Finder Quiz
+![WFH Setup Finder Quiz](docs/screenshots/QUIZ_WFH.png)
+
+### 4. Product Page
+![Product Page](docs/screenshots/ProductScreen.png)
+
+### 5. Favourites / Wishlist
+![Favourites](docs/screenshots/Favourites_WFH.png)
+
+### 6. Shopping Cart
+![Shopping Cart](docs/screenshots/shopping_cart%20WFH.png)
+
+### 7. Product Catalog (Back Office)
+![Product Catalog](docs/screenshots/ProductCatalog%20WFH.png)
